@@ -1,0 +1,6 @@
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.Form1.resources
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.csproj.GenerateResource.cache
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.AssemblyInfoInputs.cache
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.AssemblyInfo.cs
+C:\Users\n8804\OneDrive\Desktop\3º\ARCIDES\PRACTICA3_A\CRUDS\CRUD_4845347\CRUD_4845347\obj\Debug\net10.0-windows\CRUD_4845347.csproj.CoreCompileInputs.cache
